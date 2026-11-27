@@ -1,0 +1,17 @@
+name: mitoduphunter-avian
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10,<3.13
+  - biopython>=1.81
+  - numpy>=1.24
+  - matplotlib-base>=3.7
+  - minimap2>=2.26
+  - blast>=2.14
+  - hmmer>=3.3.2
+  - curl>=8.0
+  - pytest>=7.4
+  - pip
+  - pip:
+      - -e .

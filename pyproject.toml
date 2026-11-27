@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mitoduphunter-avian"
+version = "3.1.0"
+description = "Avian-dedicated structural, coverage, local-graph and ND6-rescue detector for collapsed mitochondrial duplications and assembly completeness errors (Class Aves)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Kazuya Nagai", email = "nagai@iwate-u.ac.jp"}
+]
+keywords = [
+  "bioinformatics",
+  "mitochondrial-dna",
+  "birds",
+  "aves",
+  "control-region-duplication",
+  "assembly-qc",
+  "genomics"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+dependencies = [
+  "biopython>=1.81",
+  "matplotlib>=3.7",
+  "numpy>=1.24"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4"
+]
+
+[project.scripts]
+mitoduphunter = "mitoduphunter_avian.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"mitoduphunter_avian.data" = ["*.faa", "*.fna", "*.hmm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

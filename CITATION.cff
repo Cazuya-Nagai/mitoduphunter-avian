@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use MitoDupHunter-Avian in your research, please cite the software and accompanying study below."
+title: "MitoDupHunter-Avian: Avian-dedicated structural, coverage, local-graph and ND6-rescue QC engine for mitochondrial genome duplications"
+version: "3.1.0"
+date-released: "2026-11-27"
+license: "MIT"
+type: software
+authors:
+  - family-names: "Nagai"
+    given-names: "Kazuya"
+    affiliation: "Faculty of Agriculture, Iwate University, Morioka, Japan"
+    orcid: "https://orcid.org/0000-0002-0527-5922"
+keywords:
+  - avian mitogenomics
+  - control region duplication
+  - concerted evolution
+  - assembly quality control
+  - Class Aves
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Nagai"
+      given-names: "Kazuya"
+      orcid: "https://orcid.org/0000-0002-0527-5922"
+  title: "Raw-read diagnostics expose widespread collapsed mitochondrial duplications across birds without detectable life-history effects"
+  journal: "Proceedings of the Royal Society B: Biological Sciences"
+  year: 2026

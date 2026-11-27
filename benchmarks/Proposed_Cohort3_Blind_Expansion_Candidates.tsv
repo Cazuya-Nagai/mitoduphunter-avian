@@ -1,0 +1,26 @@
+candidate_rank	selection_stratum	species	order	public_accession	length_bp	current_clean_tier1_state	current_detailed_class	estimated_ena_stream_mb	estimated_cache_gz_mb	audit_goal
+1	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Vultur gryphus	Accipitriformes	NC_058600.1	16808	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+2	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Anarhynchus montanus	Charadriiformes	NC_087758.1	16940	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+3	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Charadrius hiaticula	Charadriiformes	OZ558874.1	16906	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+4	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Crex crex	Gruiformes	OZ500575.1	18172	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+5	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Gallinula chloropus	Gruiformes	OZ175178.1	17039	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+6	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Geronticus eremita	Pelecaniformes	OZ564979.1	16802	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+7	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Platalea leucorodia	Pelecaniformes	OZ238968.1	17147	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+8	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Dryobates pubescens	Piciformes	CM026040.1	16842	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+9	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Melanerpes aurifrons	Piciformes	CM022134.1	16844	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+10	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Strigops habroptila	Psittaciformes	CM013787.2	17830	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+11	Cohort3_A_HighDiscovery_1CR_in_DupOrder	Spheniscus demersus	Sphenisciformes	CM116778.1	17380	1CR	1CR_verified_longread	50	16	Hunt hidden reference-propagated collapse in 1CR long-read assembly inside duplication-active order
+12	Cohort3_B_Untouched_IntactDup_Control	Mareca falcata	Anseriformes	CM131435.1	16433	PsiCR	TDRL_intermediate	50	16	Blind specificity & intact-2CR control on untouched clade
+13	Cohort3_B_Untouched_IntactDup_Control	Calypte anna	Apodiformes	CM016612.1	18981	2CR	2CR_complete_dup	50	16	Blind specificity & intact-2CR control on untouched clade
+14	Cohort3_B_Untouched_IntactDup_Control	Caprimulgus europaeus	Caprimulgiformes	OZ573955.1	18155	2CR	2CR_cr_focused	50	16	Blind specificity & intact-2CR control on untouched clade
+15	Cohort3_B_Untouched_IntactDup_Control	Cariama cristata	Cariamiformes	CM020379.1	21618	2CR	2CR_complete_dup	50	16	Blind specificity & intact-2CR control on untouched clade
+16	Cohort3_B_Untouched_IntactDup_Control	Ciconia episcopus	Ciconiiformes	OZ565824.1	20272	2CR	2CR_complete_dup	50	16	Blind specificity & intact-2CR control on untouched clade
+17	Cohort3_B_Untouched_IntactDup_Control	Pampusana sanctaecrucis	Columbiformes	CM186924.1	18536	PsiCR	PsiCR_degenerated	50	16	Blind specificity & intact-2CR control on untouched clade
+18	Cohort3_B_Untouched_IntactDup_Control	Merops nubicus	Coraciiformes	CM020464.1	18687	2CR	2CR_cr_focused	50	16	Blind specificity & intact-2CR control on untouched clade
+19	Cohort3_B_Untouched_IntactDup_Control	Cuculus canorus	Cuculiformes	CM030679.1	19698	PsiCR	PsiCR_degenerated	50	16	Blind specificity & intact-2CR control on untouched clade
+20	Cohort3_C_Untouched_1CR_Negative_Control	Dromaius novaehollandiae	Casuariiformes	CM072429.1	16780	1CR	1CR_verified_longread	50	16	Blind 1CR specificity control on untouched species
+21	Cohort3_C_Untouched_1CR_Negative_Control	Callipepla californica	Galliformes	CM041362.1	16706	1CR	1CR_verified_longread	50	16	Blind 1CR specificity control on untouched species
+22	Cohort3_C_Untouched_1CR_Negative_Control	Centrocercus minimus	Galliformes	CM016737.1	16641	1CR	1CR_verified_longread	50	16	Blind 1CR specificity control on untouched species
+23	Cohort3_C_Untouched_1CR_Negative_Control	Chlamydotis macqueenii	Otidiformes	CM071425.1	16918	1CR	1CR_verified_longread	50	16	Blind 1CR specificity control on untouched species
+24	Cohort3_C_Untouched_1CR_Negative_Control	Otis tarda	Otidiformes	OZ501422.1	16837	1CR	1CR_verified_longread	50	16	Blind 1CR specificity control on untouched species
+25	Cohort3_C_Untouched_1CR_Negative_Control	Agelaius phoeniceus	Passeriformes	CM119748.1	16774	1CR	1CR_verified_longread	50	16	Blind 1CR specificity control on untouched species

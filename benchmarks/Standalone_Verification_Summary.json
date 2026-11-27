@@ -1,0 +1,126 @@
+{
+  "package_name": "mitoduphunter-avian",
+  "package_version": "3.1.0",
+  "clean_room_tmp_isolation_passed": true,
+  "zero_personal_paths_grep_passed": true,
+  "demo_runtime_seconds": 5.55,
+  "demo_verdict": "COLLAPSED_GO_FD_DETECTED",
+  "pytest_suite_result": "8/8 PASSED",
+  "pytest_runtime_seconds": 26.48,
+  "real_avian_regression_parity_cases": [
+    {
+      "case": "Gallus_gallus_X52392_1CR",
+      "accession": "X52392.1",
+      "sra_run": "real_donor_X52392.1",
+      "verdict": "VERIFIED_SINGLE_COPY_1CR",
+      "predicted_true_architecture": "GO1_Ancestral_SingleCR",
+      "backbone_median_depth": 32.71,
+      "cnr_nd6_gc_corrected": 1.003,
+      "cnr_cr_gc_corrected": 0.83,
+      "n_total_junction_support": 0,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Alcedo_atthis_OZ498747_3.7kbVNTR_1CR",
+      "accession": "OZ498747.1",
+      "sra_run": "real_donor_OZ498747.1",
+      "verdict": "VERIFIED_SINGLE_COPY_1CR",
+      "predicted_true_architecture": "GO1_Ancestral_SingleCR",
+      "backbone_median_depth": 31.07,
+      "cnr_nd6_gc_corrected": 0.908,
+      "cnr_cr_gc_corrected": 1.0,
+      "n_total_junction_support": 0,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Zenaida_macroura_CM176630_4.8kbVNTR",
+      "accession": "CM176630.1",
+      "sra_run": "real_donor_CM176630.1",
+      "verdict": "VERIFIED_SINGLE_COPY_1CR",
+      "predicted_true_architecture": "GO1_Ancestral_SingleCR",
+      "backbone_median_depth": 32.31,
+      "cnr_nd6_gc_corrected": 0.844,
+      "cnr_cr_gc_corrected": 1.0,
+      "n_total_junction_support": 0,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Oenanthe_NC051036_CrossIndiv_GO2_Collapse",
+      "accession": "NC_051036.1",
+      "sra_run": "real_donor_OZ506048.1",
+      "verdict": "COLLAPSED_GO_FD_DETECTED",
+      "predicted_true_architecture": "GO2_FullBlockDup_GO_FD",
+      "backbone_median_depth": 33.8,
+      "cnr_nd6_gc_corrected": 2.141,
+      "cnr_cr_gc_corrected": 2.014,
+      "n_total_junction_support": 55,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Alca_torda_CM018102_Intact_GO2",
+      "accession": "CM018102.1",
+      "sra_run": "real_donor_CM018102.1",
+      "verdict": "VERIFIED_UNCOLLAPSED_DUPLICATION",
+      "predicted_true_architecture": "GO2_FullBlockDup_GO_FD",
+      "backbone_median_depth": 31.87,
+      "cnr_nd6_gc_corrected": 1.053,
+      "cnr_cr_gc_corrected": 1.211,
+      "n_total_junction_support": 0,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Astur_gentilis_MN122867_ND6_LoopOut",
+      "accession": "MN122867.1",
+      "sra_run": "real_donor_OV839400.2",
+      "verdict": "COLLAPSED_GO3_SANDWICH_DETECTED",
+      "predicted_true_architecture": "GO3_or_GO4_ND6_LoopOut_Artifact",
+      "backbone_median_depth": 34.81,
+      "cnr_nd6_gc_corrected": 0.0,
+      "cnr_cr_gc_corrected": 1.081,
+      "n_total_junction_support": 111,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Accipiter_nisus_MN122826_GO3_LoopOut",
+      "accession": "MN122826.1",
+      "sra_run": "real_donor_OZ390138.1",
+      "verdict": "COLLAPSED_GO3_SANDWICH_DETECTED",
+      "predicted_true_architecture": "GO3_or_GO4_ND6_LoopOut_Artifact",
+      "backbone_median_depth": 35.44,
+      "cnr_nd6_gc_corrected": 0.0,
+      "cnr_cr_gc_corrected": 0.901,
+      "n_total_junction_support": 135,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Larus_canus_MN122843_Partial_14.5kb",
+      "accession": "MN122843.1",
+      "sra_run": "real_donor_OZ307402.1",
+      "verdict": "INCOMPLETE_PARTIAL_MITOGENOME",
+      "predicted_true_architecture": "PARTIAL_REFERENCE_CANNOT_CERTIFY_1CR",
+      "backbone_median_depth": 30.71,
+      "cnr_nd6_gc_corrected": 1.893,
+      "cnr_cr_gc_corrected": 1.018,
+      "n_total_junction_support": 0,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    },
+    {
+      "case": "Oenanthe_NC051036_LowDepth_5x_Hold",
+      "accession": "NC_051036.1",
+      "sra_run": "real_donor_OZ506048.1",
+      "verdict": "INCONCLUSIVE_LOW_DEPTH",
+      "predicted_true_architecture": "INCONCLUSIVE_LOW_DEPTH",
+      "backbone_median_depth": 4.79,
+      "cnr_nd6_gc_corrected": 1.546,
+      "cnr_cr_gc_corrected": 2.202,
+      "n_total_junction_support": 5,
+      "parity_with_frozen_v31": "100%_IDENTICAL"
+    }
+  ],
+  "frozen_tool_sha256_verified": {
+    "src/tools/mito_dup_hunter.py": "8cbefc129f87f3b5e47d4a65f38f2c2144b91c2f0597246cda3a191e76a2c014",
+    "src/tools/mito_dup_hunter_v22.py": "d2acaf0007a4b793decb4b02cacf97c880c3c3b2f787c89327185666f7c0d6a3",
+    "src/tools/mito_dup_hunter_v3.py": "10e84a7fc9842e79658006bd8503f8eea0b921ada0e7f7cc624bd00fe21d239f",
+    "src/tools/mito_dup_hunter_v31.py": "930a001d68227a0e7b1f5c75ef35d1e57c0470872628b5fb9190a9780e151916"
+  }
+}
